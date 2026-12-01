@@ -1,0 +1,73 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Workflow bar",
+    "zh": "Workflow 库"
+  },
+  "description": {
+    "en": "A self-hosted index for dsh-workflow-bar: a saved-workflow library with /workflow, a sidebar page, and an agent tool.",
+    "zh": "dsh-workflow-bar 的自托管索引：带 /workflow、侧边栏管理页与 agent 工具的 workflow 库。"
+  },
+  "metadata": {
+    "categories": {
+      "workflow": {
+        "title": {
+          "en": "Workflow & automation",
+          "zh": "工作流与自动化"
+        }
+      }
+    },
+    "labels": {},
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-workflow-bar",
+      "title": {
+        "en": "Workflow bar",
+        "zh": "Workflow 库"
+      },
+      "description": {
+        "en": "Save workflow scripts once and run them by name; manage the library from a left-sidebar page.",
+        "zh": "脚本存一次、按名字就能跑；左侧边栏一整页管理。"
+      },
+      "icon": "https://github.com/Jaycebox/dsh-workflow-bar/raw/main/icon.svg",
+      "author": "Jaycebox",
+      "homepage": "https://github.com/Jaycebox/dsh-workflow-bar#readme",
+      "repository": {
+        "url": "https://github.com/Jaycebox/dsh-workflow-bar"
+      },
+      "metadata": {
+        "category": "workflow",
+        "keywords": [
+          "deepseek",
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "workflow",
+          "workflows",
+          "slash-command",
+          "sidebar",
+          "automation",
+          "orchestration"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796146998,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Jaycebox/dsh-workflow-bar.git",
+            "commit": "f82219de0dc27b84b3fb99293c19e1da1461258e"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1"
+          }
+        }
+      ]
+    }
+  ]
+}
