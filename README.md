@@ -57,6 +57,13 @@ this `package.json`. The same path works through the agent:
 plugin_manager install_bundle target="<absolute path to this directory>"
 ```
 
+**Prebuilt tarball** (no build approval): every release attaches the packed
+package, so this also works:
+
+```bash
+dsh plugin --profile desktop add -w "https://github.com/Jaycebox/dsh-workflow-bar/releases/download/v1.0.0/dsh-workflow-bar-1.0.0.tgz"
+```
+
 Installation writes the bundle into the profile and survives restarts. Reload
 the window once so the sidebar row and the client half are in the page's module
 graph.

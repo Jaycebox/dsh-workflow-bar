@@ -50,6 +50,12 @@ dsh plugin --profile desktop add github:<owner>/dsh-workflow-bar
 plugin_manager install_bundle target="<本目录的绝对路径>"
 ```
 
+**预构建 tarball**（免构建授权）：每个 release 都附带打包好的包，所以这样也行：
+
+```bash
+dsh plugin --profile desktop add -w "https://github.com/Jaycebox/dsh-workflow-bar/releases/download/v1.0.0/dsh-workflow-bar-1.0.0.tgz"
+```
+
 安装会写进 profile，重启后仍在。装完刷新一次窗口，侧边栏那一行和客户端半区才会进入页面的模块图。
 
 ## 快速上手

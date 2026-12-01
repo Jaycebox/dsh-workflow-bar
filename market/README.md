@@ -30,10 +30,14 @@ from those files, so an entry is never submitted to `plugins.json` directly.
   not captured from a live window**; replace it with a real capture when one is
   available and the declaration keeps working.
 - **npm**: publishing links download counts automatically through the package's
-  `repository` field; listing works the same without it.
-- **Tarball**: only needed when the repository cannot be installed from source.
-  This one can (`dsh plugin add github:Jaycebox/dsh-workflow-bar`), so no
-  `tarball:` field.
+  `repository` field; listing works the same without it. The project has no npm
+  account, so this is intentionally left out.
+- **Tarball**: declared as the v1.0.0 GitHub Release asset
+  (`releases/download/v1.0.0/…tgz`, a pinned tag with a versioned filename, which
+  does not rot). Storefronts offer it instead of the build-from-source command,
+  so users get a prebuilt install without an npm package. Re-cut it per release:
+  `npm pack` → `gh release create vX.Y.Z <tgz>` → update the tag in
+  `awesome-dsh-plugin.yml`.
 
 ## Requested change only
 

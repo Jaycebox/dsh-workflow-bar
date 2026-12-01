@@ -12,6 +12,7 @@ workflows/
 tmp/
 *.log
 *.local.*
+*.tgz
 .DS_Store
 Thumbs.db
 .idea/
