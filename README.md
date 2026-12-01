@@ -213,8 +213,9 @@ Layout:
 
 ## Publishing to the plugin market
 
-1. Push the repository, then fix `repository`, `homepage`, and `bugs` in
-   `package.json` (they currently point at `youcanyouup/dsh-workflow-bar`).
+1. Push the repository. `repository`, `homepage`, and `bugs` in `package.json`
+   already point at `Jaycebox/dsh-workflow-bar`; change them only if you publish
+   under another account.
 2. **Community market (awesome-dsh-plugin).** `dshmarket` and the Discover page
    read `https://awesome-dsh-plugin.com/plugins.json`. Submit an entry by pull
    request to

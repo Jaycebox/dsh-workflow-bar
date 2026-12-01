@@ -169,7 +169,7 @@ npm run test    # 客户端 bundle 求值测试
 
 ## 发布到插件市场
 
-1. 推仓库，然后把 `package.json` 里的 `repository`、`homepage`、`bugs` 改成你自己的地址（现在指向 `youcanyouup/dsh-workflow-bar`）。
+1. 推仓库。`package.json` 里的 `repository`、`homepage`、`bugs` 已经指向 `Jaycebox/dsh-workflow-bar`，只有换账号发布时才需要改。
 2. **社区市场（awesome-dsh-plugin）**：`dshmarket` 与 Discover 页读的是 `https://awesome-dsh-plugin.com/plugins.json`。向
    [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) 提 PR 加一条；
    [`market/awesome-dsh-plugin.entry.json`](market/awesome-dsh-plugin.entry.json) 已经按它的字段准备好，`install` 用的是 `github:` 形式。

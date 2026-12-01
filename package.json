@@ -46,15 +46,15 @@
     "automation",
     "orchestration"
   ],
-  "author": "youcanyouup",
+  "author": "Jaycebox",
   "license": "MIT",
-  "homepage": "https://github.com/youcanyouup/dsh-workflow-bar#readme",
+  "homepage": "https://github.com/Jaycebox/dsh-workflow-bar#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/youcanyouup/dsh-workflow-bar.git"
+    "url": "git+https://github.com/Jaycebox/dsh-workflow-bar.git"
   },
   "bugs": {
-    "url": "https://github.com/youcanyouup/dsh-workflow-bar/issues"
+    "url": "https://github.com/Jaycebox/dsh-workflow-bar/issues"
   },
   "scripts": {
     "test": "node test/client-smoke.mjs",
