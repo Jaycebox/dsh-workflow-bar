@@ -29,9 +29,10 @@ from those files, so an entry is never submitted to `plugins.json` directly.
   with no pull request. That image is **rendered by `scripts/render-assets.py`,
   not captured from a live window**; replace it with a real capture when one is
   available and the declaration keeps working.
-- **npm**: publishing links download counts automatically through the package's
-  `repository` field; listing works the same without it. The project has no npm
-  account, so this is intentionally left out.
+- **npm**: published as `dsh-workflow-bar@1.0.0` (npm account `he0zeng`). The
+  listing needs no field for it — the market reads the mapping from the registry
+  through the package's `repository` field, which points at the listed repo, and
+  a hand-written `npm:` key in the entry is rejected by validation.
 - **Tarball**: declared as the v1.0.0 GitHub Release asset
   (`releases/download/v1.0.0/…tgz`, a pinned tag with a versioned filename, which
   does not rot). Storefronts offer it instead of the build-from-source command,

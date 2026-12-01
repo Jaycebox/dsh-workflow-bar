@@ -37,10 +37,16 @@
 
 ## 安装
 
-**从市场或 GitHub 安装**（仓库发布后）：
+**从 npm 安装**（包名 `dsh-workflow-bar`）：
 
 ```bash
-dsh plugin --profile desktop add github:<owner>/dsh-workflow-bar
+dsh plugin --profile desktop add dsh-workflow-bar
+```
+
+**从 GitHub 安装**：
+
+```bash
+dsh plugin --profile desktop add github:Jaycebox/dsh-workflow-bar
 ```
 
 **从本地目录安装**：`Plugins` → `Add plugin` → 选这个 `package.json` 所在目录。

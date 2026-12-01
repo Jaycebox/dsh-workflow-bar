@@ -44,10 +44,16 @@ whole library from a row in the left sidebar.
 
 ## Install
 
-**From a market or GitHub** (once the repository is published):
+**From npm** (published as `dsh-workflow-bar`):
 
 ```bash
-dsh plugin --profile desktop add github:<owner>/dsh-workflow-bar
+dsh plugin --profile desktop add dsh-workflow-bar
+```
+
+**From GitHub**:
+
+```bash
+dsh plugin --profile desktop add github:Jaycebox/dsh-workflow-bar
 ```
 
 **From a local checkout**: `Plugins` → `Add plugin` → the directory containing
