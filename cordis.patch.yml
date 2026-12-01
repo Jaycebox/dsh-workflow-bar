@@ -1,0 +1,6 @@
+# dsh-workflow-bar bundle patch.
+# Inserted when this bundle is composed into a profile. One Host row; the
+# client half rides the package's `dsh.client` declaration.
+- insert:
+    - id: workflow-bar
+      name: 'dsh-workflow-bar'

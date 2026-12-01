@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" aria-label="A Workflows page beside the left sidebar: a saved workflow list on the left and its script and run command on the right">
+  <rect x="24" y="24" width="592" height="252" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="24" y="24" width="118" height="252" rx="14" fill="#EEF2F7"/>
+  <rect x="24" y="24" width="118" height="44" fill="#EEF2F7"/>
+  <rect x="40" y="40" width="58" height="9" rx="4.5" fill="#94A3B8"/>
+  <rect x="40" y="72" width="86" height="20" rx="7" fill="#DCE6F5"/>
+  <rect x="40" y="72" width="3" height="20" rx="1.5" fill="#2563EB"/>
+  <g fill="#B9C6D8">
+    <rect x="40" y="106" width="78" height="20" rx="7"/>
+    <rect x="40" y="136" width="78" height="20" rx="7"/>
+    <rect x="40" y="166" width="78" height="20" rx="7"/>
+  </g>
+  <rect x="142" y="24" width="1.5" height="252" fill="#E2E8F0"/>
+  <rect x="162" y="42" width="96" height="11" rx="5.5" fill="#334155"/>
+  <rect x="162" y="72" width="1.5" height="182" fill="#EDF1F7"/>
+  <rect x="180" y="74" width="184" height="1.5" fill="#EDF1F7"/>
+  <g>
+    <rect x="164" y="82" width="184" height="42" rx="9" fill="#FFFFFF" stroke="#DCE6F5" stroke-width="1.2"/>
+    <rect x="176" y="92" width="92" height="8" rx="4" fill="#475569"/>
+    <rect x="176" y="106" width="150" height="7" rx="3.5" fill="#CBD5E1"/>
+    <rect x="174" y="82" width="3" height="42" rx="1.5" fill="#2563EB"/>
+  </g>
+  <g>
+    <rect x="164" y="134" width="184" height="42" rx="9" fill="#FFFFFF" stroke="#E6ECF5" stroke-width="1.2"/>
+    <rect x="176" y="144" width="76" height="8" rx="4" fill="#64748B"/>
+    <rect x="176" y="158" width="138" height="7" rx="3.5" fill="#D7DFEA"/>
+  </g>
+  <g>
+    <rect x="164" y="186" width="184" height="42" rx="9" fill="#FFFFFF" stroke="#E6ECF5" stroke-width="1.2"/>
+    <rect x="176" y="196" width="104" height="8" rx="4" fill="#64748B"/>
+    <rect x="176" y="210" width="120" height="7" rx="3.5" fill="#D7DFEA"/>
+  </g>
+  <rect x="372" y="42" width="220" height="212" rx="11" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="390" y="60" width="118" height="11" rx="5.5" fill="#334155"/>
+  <rect x="390" y="82" width="172" height="7" rx="3.5" fill="#D7DFEA"/>
+  <rect x="390" y="104" width="182" height="30" rx="7" fill="#F1F5F9"/>
+  <rect x="400" y="115" width="126" height="8" rx="4" fill="#8FA1B8"/>
+  <rect x="560" y="110" width="0" height="0"/>
+  <rect x="522" y="110" width="40" height="18" rx="6" fill="#2563EB"/>
+  <rect x="390" y="152" width="182" height="84" rx="8" fill="#0F1B2D"/>
+  <g fill="#5F89C0">
+    <rect x="402" y="164" width="86" height="6" rx="3"/>
+    <rect x="402" y="178" width="132" height="6" rx="3"/>
+    <rect x="402" y="192" width="104" height="6" rx="3"/>
+    <rect x="402" y="206" width="146" height="6" rx="3"/>
+    <rect x="402" y="220" width="70" height="6" rx="3"/>
+  </g>
+  <circle cx="278" cy="103" r="0" fill="none"/>
+</svg>

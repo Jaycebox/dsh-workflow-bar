@@ -1,0 +1,18 @@
+# Installed dependencies and build output
+node_modules/
+dist/
+
+# Local DSH state: never publish a user's workflows or session data.
+workflows/
+.dsh/
+*.workflow.json
+
+# Scratch and editor files
+.dsh-tools/
+tmp/
+*.log
+*.local.*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

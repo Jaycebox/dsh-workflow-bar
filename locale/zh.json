@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Workflow 库",
+    "description": "把 workflow 脚本存一次，之后按名字直接跑。左侧边栏的「Workflow 库」打开管理页，可以列出、新建、编辑、删除已注册的 workflow；\"/workflow-add <需求描述>\" 触发创建流程，由 agent 写脚本并保存；\"/workflow-list\" 列出整个库；\"/workflow <名称> <输入>\" 把已保存的脚本交给 agent 的 workflow 工具执行。workflow 以 JSON 文件保存在 ~/.dsh/workflows（或本行配置的目录），重启后仍在，也可以脱离 DSH 直接编辑或纳入版本管理。运行一次会消耗一轮 agent 对话及其子代理的 token，面板本身不消耗模型 token。运行路径需要挂载 workflow 工具的 agent preset：standard 和 cordis 可以，ptc 和 minimal 不行。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

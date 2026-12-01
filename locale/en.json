@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Workflow bar",
+    "description": "Save workflow scripts once and run them by name. The left sidebar row \"Workflow 库\" opens a library page that lists, creates, edits, and deletes saved workflows; \"/workflow-add <requirement>\" starts a creation flow where the agent writes the script and saves it; \"/workflow-list\" lists the library; \"/workflow <name> <input>\" hands a saved script to the agent's workflow tool. Workflows are JSON files under ~/.dsh/workflows (or the directory this row configures), so they survive restarts and can be edited or version-controlled outside DSH. Running a workflow costs one agent turn plus its subagents; the panel itself costs no model tokens. The run path needs an agent preset that mounts the workflow tool: standard and cordis do, ptc and minimal do not.",
+    "detail": "docs/DETAIL.md"
+  }
+}
