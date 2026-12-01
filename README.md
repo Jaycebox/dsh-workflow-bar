@@ -217,11 +217,14 @@ Layout:
    already point at `Jaycebox/dsh-workflow-bar`; change them only if you publish
    under another account.
 2. **Community market (awesome-dsh-plugin).** `dshmarket` and the Discover page
-   read `https://awesome-dsh-plugin.com/plugins.json`. Submit an entry by pull
-   request to
-   [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin);
-   [`market/awesome-dsh-plugin.entry.json`](market/awesome-dsh-plugin.entry.json)
-   already has the shape, with `install` set to the `github:` form.
+   read the `plugins.json` that
+   [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)
+   generates from `data/plugins/*.yml`. Submission is one file in a pull request:
+   copy [`market/awesome-dsh-plugin.yml`](market/awesome-dsh-plugin.yml) to
+   `data/plugins/Jaycebox__dsh-workflow-bar.yml`. Two rules bite: the repository
+   must be at least one day old and carry the `dsh-plugin` topic, and a custom
+   `icon:` must be a GitHub-hosted raster image (SVG is refused, so the card
+   falls back to your avatar without one).
 3. **Official DSH market index (optional, self-hosted).** `npm run index`
    generates a format-1 index at `market/index.json` from the current git remote
    and commit. Host it anywhere public (for example this repository's raw URL)

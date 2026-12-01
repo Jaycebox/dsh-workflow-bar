@@ -170,9 +170,13 @@ npm run test    # 客户端 bundle 求值测试
 ## 发布到插件市场
 
 1. 推仓库。`package.json` 里的 `repository`、`homepage`、`bugs` 已经指向 `Jaycebox/dsh-workflow-bar`，只有换账号发布时才需要改。
-2. **社区市场（awesome-dsh-plugin）**：`dshmarket` 与 Discover 页读的是 `https://awesome-dsh-plugin.com/plugins.json`。向
-   [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) 提 PR 加一条；
-   [`market/awesome-dsh-plugin.entry.json`](market/awesome-dsh-plugin.entry.json) 已经按它的字段准备好，`install` 用的是 `github:` 形式。
+2. **社区市场（awesome-dsh-plugin）**：`dshmarket` 与 Discover 页读的是
+   [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)
+   由 `data/plugins/*.yml` 生成的 `plugins.json`。投稿方式是 PR 里只加一个文件：
+   把 [`market/awesome-dsh-plugin.yml`](market/awesome-dsh-plugin.yml) 复制成
+   `data/plugins/Jaycebox__dsh-workflow-bar.yml`。有两条硬规则：仓库创建需满 1 天、
+   并带 `dsh-plugin` topic；自定义 `icon:` 必须是 GitHub 图床上的位图（SVG 不收，
+   不写则回退到作者头像）。
 3. **官方 DSH 市场索引（可选、自托管）**：`npm run index` 会按当前 git remote 与 commit 生成 format-1 索引 `market/index.json`，
    放到任意公开地址（例如本仓库的 raw 链接），再到 Settings → 插件源里添加。
 
