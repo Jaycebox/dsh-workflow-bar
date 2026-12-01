@@ -20,11 +20,15 @@ from those files, so an entry is never submitted to `plugins.json` directly.
 
 ## Optional extras
 
-- **Icon**: `icon:` must be a GitHub-hosted **raster** image (png/jpg/jpeg/webp,
-  ~96px tile); SVG is refused. Without one the card shows the owner's avatar.
-- **Screenshots**: add a `screenshots.json` next to `package.json` in this
-  repository listing 1–8 image paths; the market picks it up on the next build,
-  with no pull request here.
+- **Icon**: declared in `awesome-dsh-plugin.yml` as
+  `assets/icon-256.png` — a GitHub-hosted 256×256 raster, which is the only kind
+  the list accepts (SVG is refused). Regenerate it with
+  `scripts/render-assets.py` if the mark changes.
+- **Screenshots**: `screenshots.json` at the repository root declares
+  `assets/panel-illustration.png`, which storefronts pick up on the next build
+  with no pull request. That image is **rendered by `scripts/render-assets.py`,
+  not captured from a live window**; replace it with a real capture when one is
+  available and the declaration keeps working.
 - **npm**: publishing links download counts automatically through the package's
   `repository` field; listing works the same without it.
 - **Tarball**: only needed when the repository cannot be installed from source.

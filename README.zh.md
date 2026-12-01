@@ -26,6 +26,7 @@
 - [权限与隐私](#权限与隐私)
 - [已知限制](#已知限制)
 - [开发](#开发)
+- [市场素材](#市场素材)
 - [发布到插件市场](#发布到插件市场)
 - [License](#license)
 
@@ -166,6 +167,15 @@ npm run test    # 客户端 bundle 求值测试
 | `lib/web.js` | 同源 JSON 路由及其信任栅栏 |
 | `lib/client.js` | 侧边栏行、管理页、`/workflow` 选择器 |
 | `test/client-smoke.mjs` | 浏览器 bundle 求值测试 |
+| `scripts/render-assets.py` | 绘制市场图标与面板插图 |
+
+## 市场素材
+
+`assets/icon-256.png` 与 `assets/panel-illustration.png` 由
+`scripts/render-assets.py`（Pillow，DSH 运行时自带）生成，`screenshots.json`
+把插图声明给市场。插图是**画出来的，不是截屏**——它如实描绘了页面，但不是真实窗口
+捕获；以后有真截图直接替换同名文件即可，声明不用改。插件详情页仍用矢量
+`docs/preview.svg`，由 DSH 原生渲染。
 
 ## 发布到插件市场
 

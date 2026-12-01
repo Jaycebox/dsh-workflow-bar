@@ -31,6 +31,7 @@ whole library from a row in the left sidebar.
 - [Permissions and privacy](#permissions-and-privacy)
 - [Limitations](#limitations)
 - [Development](#development)
+- [Storefront assets](#storefront-assets)
 - [Publishing to the plugin market](#publishing-to-the-plugin-market)
 - [License](#license)
 
@@ -210,6 +211,17 @@ Layout:
 | `lib/web.js` | The same-origin JSON route and its trust fence |
 | `lib/client.js` | Sidebar row, management page, `/workflow` picker |
 | `test/client-smoke.mjs` | Browser-bundle evaluation test |
+| `scripts/render-assets.py` | Draws the storefront icon and panel illustration |
+
+## Storefront assets
+
+`assets/icon-256.png` and `assets/panel-illustration.png` are produced by
+`scripts/render-assets.py` (Pillow, bundled with the DSH runtime), and
+`screenshots.json` declares the illustration for storefronts. The illustration
+is **drawn, not captured** — it depicts the page faithfully but is not a live
+window capture; replace the file with a real one when you have it and the
+declaration keeps working. The plugin's own detail page still uses the vector
+`docs/preview.svg`, which DSH renders natively.
 
 ## Publishing to the plugin market
 
